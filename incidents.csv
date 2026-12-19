@@ -1,0 +1,13 @@
+id,date,service,niveau,description,statut
+INC-001,2026-11-03,auth-mfa,critique,Échec massif de connexion après changement de politique MFA,ouvert
+INC-002,2026-11-04,erp-facturation,eleve,Lenteur de l'ERP sur les écrans de facturation,en_cours
+INC-003,2026-11-05,vpn-agences,moyen,Déconnexions répétées du VPN depuis deux agences,clos
+INC-004,2026-11-06,messagerie,faible,Retard de livraison des courriels internes,clos
+INC-005,2026-11-07,auth-entra,critique,Accès conditionnel bloquant les utilisateurs nomades,ouvert
+INC-006,2026-11-08,serveur-fichiers,eleve,Espace disque saturé sur le partage commun,en_cours
+INC-007,2026-11-09,erp-facturation,moyen,Génération de PDF en échec pour certains clients,clos
+INC-008,2026-11-10,siem,faible,Retard d'ingestion des journaux d'un collecteur,clos
+INC-009,2026-11-11,vpn-agences,critique,Tunnel VPN indisponible sur le site principal,ouvert
+INC-010,2026-11-12,messagerie,moyen,Filtrage antispam en erreur sur un domaine,clos
+INC-011,2026-11-13,auth-mfa,eleve,Code MFA non reçu par une partie des utilisateurs,en_cours
+INC-012,2026-11-14,serveur-fichiers,moyen,Échec de sauvegarde nocturne du partage,ouvert
